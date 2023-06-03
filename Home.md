@@ -6,12 +6,15 @@ It contains core classes and method that can be useful in solving leetcode linke
 
 ## File linkedl.py
 This file has the core classes and methods that you may need to solve linked list questions on leetcode
-* ##     There are two classes 
-* ##     ListNode - this is the class for a linked list node. This is commonly used in leetcode  
-                     Leetcode often provides this class on linked list problems. 
+##     There are two classes 
+* ##     ListNode - The structure for the linked list node. Leetcode often provides this class on linked list problems. 
 * ##     SLinkedList - this is the class for the list of nodes. It includes these methods. 
-A linked list object that contains all your nodes. 
-# ##           AddToBeginning
+* ##           addToBeginning
+* ##           addToEnd 
+* ##           addInBetween
+* ##           removeNode
+* ##           findNode
+* ##           listPrint
 * ##     Solution Class - This is the boiler plate class that leet code give you. 
 * ##        In this class I put all the test cases that test the methods in the SLinkedList class
 
