@@ -1,7 +1,7 @@
 # Linked List 
 ## Introduction
    
-  This is an area where you can get your linked list code ready to submit to leetcode.  
+  This is an area where you can get your linked list code ready to submit to leetcode.    
 
 ## File linkedl.py
 Contains core classes and method that can be useful in solving leetcode linked list problems.
