@@ -29,16 +29,20 @@ test different inputs.
 ## File RemoveDuplicatesfromSortedList.py
 Leetcode problem #83 Remove Duplicates from Sorted List
 
-The code works, but not in Leetcode. This is because I am not properly passing the data back and forth  
-from main program to the Solution class. 
+This code now works in Leetcode. 
    
-The way I am currently doing it is as follows:
-*    pass in list to Solution, and convert it to a linked list
-*    remove the duplicates 
-*    convert the resulting linked list to list and pass it back to the main program  
+The changes I had to make are as follows:  
+*    I had to create a function to build linked list from a list 
+*    I had to create a function to print out the values from the result linked list
+*    I had to make sure that the I was passing a ListNode object to the Solution Class.  
+I could assure this by checking the type of the argument I was passing in to deleteDuplicates method.  
+I got rid of SLinkedList Class 
 
-I need to change how I am passing data structures from 
-list to linked list.
+*    I now get rid of the forward duplicate instead of the trailing duplicate. 
+
+*    When checking for duplicates, instead of using an if statement to check one node against the node next to it, 
+I use a while statement, so if there is a long string of duplicates I can get rid of all of them. 
+
 
 ##     There are two classes 
 * ##     ListNode - The structure for the linked list node.
