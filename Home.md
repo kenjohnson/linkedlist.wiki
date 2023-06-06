@@ -75,7 +75,11 @@ This code works in Leetcode.
 
 ## Key Points
 
-* T
+* The dummy ListNode object is very useful in helping us deal  
+with the beginning of the list
+* The while loop takes care of the case when both list have entries.
+* If one list is bigger than the other, then, after exhausting the while loop, there  
+are two if statements that add the remaining items on the list to the result list.
 
 ##     Added two methods 
 *    buildLinkedList - takes a list as input, builds a linked list, and returns the linked list
@@ -93,9 +97,7 @@ It calls the method in the Solution Class and passes in the input.
 
 |  Cases  | Description| Leetcode testcase?|
 |---------|------------|---|
-|  [ 1, 2, 4 ] [1,3,4 |   Test for 2 list of the same size| yes|
+|  [ 1, 2, 4 ] [1,3,4] |   Test for 2 list of the same size| yes|
 |   [] []  | Test for 2 empty list | yes|
 |   [] [ 1 ]  |       Test the case of 1 empty list one not empty  |yes |
-|   [ 1, 2, 4 ] [ 1,2,4, 5, 6, 7 | Test for list of different sizes | |
-
-
+|   [ 1, 2, 4 ] [ 1,2,4, 5, 6, 7] | Test for list of different sizes | |
