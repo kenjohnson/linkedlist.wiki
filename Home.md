@@ -67,7 +67,35 @@ It calls the method in the Solution Class and passes in the input.
 |   [ 1, 2, 3, 4 ]  | Test for no duplicates in the list | |
 |    [ 1, 1, 2, 2, 2, 2, 3, 4, 5, 5, 6, 6, 7 ] |Test for more than one duplicate in a row (2), test for two duplicates (5) followed by another two duplicates (6) | |
 
+## File MergeTwoSortedList.py
 
+Leetcode problem 21. Merge Two Sorted Lists
 
+This code works in Leetcode. 
+
+## Key Points
+
+* T
+
+##     Added two methods 
+*    buildLinkedList - takes a list as input, builds a linked list, and returns the linked list
+*    printList - takes a linked list as input, and prints its values. 
+ 
+##     Solution Class 
+
+Contains the code that removes the duplicates.  
+
+##     Main method 
+This is the main driver file.  
+It calls the method in the Solution Class and passes in the input.   
+
+##     Test Cases
+
+|  Cases  | Description| Leetcode testcase?|
+|---------|------------|---|
+|  [ 1, 2, 4 ] [1,3,4 |   Test for 2 list of the same size| yes|
+|   [] []  | Test for 2 empty list | yes|
+|   [] [ 1 ]  |       Test the case of 1 empty list one not empty  |yes |
+|   [ 1, 2, 4 ] [ 1,2,4, 5, 6, 7 | Test for list of different sizes | |
 
 
