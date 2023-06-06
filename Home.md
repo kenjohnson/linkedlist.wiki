@@ -3,6 +3,7 @@
    
   This is an area where you can get your linked list code ready to submit to leetcode.    
  
+---
 # linkedl.py
 Contains core classes and method that can be useful in solving leetcode linked list problems.
 ##     There are two classes 
@@ -26,7 +27,7 @@ It calls the method in the Solution Class and passes in the input.
 You can add additional calls to Solution Class in order to 
 test different inputs. 
 
- 
+--- 
 # RemoveDuplicatesfromSortedList.py
 Leetcode problem #83 Remove Duplicates from Sorted List
 
@@ -69,7 +70,7 @@ It calls the method in the Solution Class and passes in the input.
 |    [ 1, 1, 2, 2, 2, 2, 3, 4, 5, 5, 6, 6, 7 ] |Test for more than one duplicate in a row (2), test for two duplicates (5) followed by another two duplicates (6) | |
 
  
-
+---
 # MergeTwoSortedList.py
 
 Leetcode problem 21. Merge Two Sorted Lists
