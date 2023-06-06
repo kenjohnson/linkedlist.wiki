@@ -58,12 +58,14 @@ It calls the method in the Solution Class and passes in the input.
 
 ##     Test Cases
 
-*    [1,1,2]     LeetCode example.  Test for 2 duplicates at the beginning
-*    [1,1,2,3,3] LeetCode example. Test for 2 duplicates at the beginning, and two duplicates at the end
-*    [1]         Test the case for just one item in the list 
-*    []          Test for no items in the list 
-*    [1,2,3,4]   Test for no duplicates in the list 
-*    [1,1,2,2,2,2,3,4,5,5,6,6,7] Test for more than one duplicate in a row (2), test for two duplicates (5) followed by another two duplicates (6) 
+|  Cases  | Description| Leetcode testcase?|
+|---------|------------|---|
+|  [ 1, 1, 2 ]|   Test for 2 duplicates at the beginning| yes|
+|   [ 1, 1, 2, 3, 3 ] | Test for 2 duplicates at the beginning, and two duplicates at the end| yes|
+|    [ 1 ]  |       Test the case for just one item in the list | |
+|    [ ]   |       Test for no items in the list | |
+|   [ 1, 2, 3, 4 ]  | Test for no duplicates in the list | |
+|    [ 1, 1, 2, 2, 2, 2, 3, 4, 5, 5, 6, 6, 7 ] |Test for more than one duplicate in a row (2), test for two duplicates (5) followed by another two duplicates (6) | |
 
 
 
