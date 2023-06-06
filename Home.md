@@ -38,7 +38,7 @@ The changes I had to make are as follows:
 I could assure this by checking the type of the argument I was passing in to deleteDuplicates method.  
 I got rid of SLinkedList Class 
 
-*    I now get rid of the forward duplicate instead of the trailing duplicate. 
+*    I now delete the forward duplicate instead of the trailing duplicate. 
 
 *    When checking for duplicates, instead of using an if statement to check one node against the node next to it, 
 I use a while statement, so if there is a long string of duplicates I can get rid of all of them. 
