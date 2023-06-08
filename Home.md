@@ -140,7 +140,7 @@ It calls the method in the Solution Class and passes in the input.
 
 |  Cases  | Description| Leetcode testcase?|
 |---------|------------|---|
-|  [ 1, 2, 3, 4, 5 |   Test for an odd number of nodes| yes|
-|   [ 1, 2,3, 4, 5 | Test for an even number of nodes | yes|
+|  [ 1, 2, 3, 4, 5 ] |   Test with an odd number of nodes| yes|
+|   [ 1, 2,3, 4, 5, 6 ] | Test with an even number of nodes | yes|
 
 
