@@ -105,3 +105,42 @@ It calls the method in the Solution Class and passes in the input.
 |   [] []  | Test for 2 empty list | yes|
 |   [] [ 1 ]  |       Test the case of 1 empty list one not empty  |yes |
 |   [ 1, 2, 4 ] [ 1,2,4, 5, 6, 7] | Test for list of different sizes | |
+
+---
+# MiddleoftheLinkedList.py
+
+Leetcode problem 876. Middle of the Linked List
+
+This code works in Leetcode. I posted the solution in  
+Leetcode, which includes an explanation
+
+## Key Points
+
+* Use two pointers.
+* Set both pointers to the beginning of the list. 
+* Advance one pointer one node at a time.
+* Advance the second pointer two nodes at a time.
+* When the second pointer reaches the end of the  
+list, the first pointer will be at the middle
+of the list. 
+
+##     Added two methods 
+*    buildLinkedList - takes a list as input, builds a linked list, and returns the linked list
+*    printList - takes a linked list as input, and prints its values. 
+ 
+##     Solution Class 
+
+Contains the code that removes the duplicates.  
+
+##     Main method 
+This is the main driver file.  
+It calls the method in the Solution Class and passes in the input.   
+
+##     Test Cases
+
+|  Cases  | Description| Leetcode testcase?|
+|---------|------------|---|
+|  [ 1, 2, 3, 4, 5 |   Test for an odd number of nodes| yes|
+|   [ 1, 2,3, 4, 5 | Test for an even number of nodes | yes|
+
+
